@@ -1,0 +1,152 @@
+/* --- PENGATURAN DASAR --- */
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+.navbar {
+    background-color: #2c3e50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.navbar-brand {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-catalog {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover, .nav-menu a.aktif {
+    background-color: #34495e;
+    color: #fff;
+}
+
+.wadah-konten {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.header-konten {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 15px;
+}
+
+.header-konten h1 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.baris-kotak {
+    display: flex;
+    gap: 30px;
+}
+
+.kotak {
+    flex: 10;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.kotak h3 {
+    color: #2980b9;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100% ;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ecf0f1;
+    font-size: 14px;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #34495e;
+}
+
+/* --- DESAIN TOMBOL CRUD --- */
+.btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 13px;
+    display: inline-block;
+}
+
+.btn-tambah {
+    background-color: #27ae60;
+    color: white;
+}
+
+.btn-edit {
+    background-color: #f39c12;
+    color: white;
+    padding: 6px 10px;
+}
+
+.btn-hapus {
+    background-color: #e74c3c;
+    color: white;
+    padding: 6px 10px;
+    margin-left: 5px;
+}
+
+.grup-isian {
+    margin-bottom: 15px;
+}
+        
+.grup-isian label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+        
+.grup-isian input, .grup-isian select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+.grup-tombol {
+    margin-top: 25px;
+}
